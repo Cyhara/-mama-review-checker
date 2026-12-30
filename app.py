@@ -9,6 +9,7 @@ version = card.get("version", "1.0.0")
 
 st.set_page_config(page_title="Cyhara Fashion review checker", page_icon="✂️")
 st.title("✂️ Cyhara Fashion · review checker")
+st.caption(f"Live Model: **v{version}** · Updated {card.get('date', '')}")
 st.write("Paste a customer review. The model says if the customer is happy, unhappy or neutral.")
 
 @st.cache_resource
