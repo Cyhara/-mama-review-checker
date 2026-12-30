@@ -1,0 +1,22 @@
+{
+  "name": "Mama Put Kitchen review checker",
+  "version": "1.0.0",
+  "date": "2026-12-29",
+  "trained_on": "6 labelled reviews (English + Nigerian Pidgin)",
+  "test_accuracy": 1.0,
+  "scikit_learn_version": "1.6.1",
+  "labels": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "intended_use": "Sort customer reviews so the manager can reply to unhappy customers first.",
+  "limits": [
+    "Made-up training data",
+    "Misses sarcasm and 'not bad'",
+    "Only knows words it has seen",
+    "Tiny 8-row dataset with only 1 negative review (no stratified split)"
+  ],
+  "author": "Isa Cynthia Zoaka",
+  "training_data_date": "2026-12-29"
+}
